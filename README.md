@@ -1,5 +1,8 @@
 # AI 尽调/投研 Skill
 
+[![skills.sh](https://skills.sh/b/316285964/ai-due-diligence-skill)](https://skills.sh/316285964/ai-due-diligence-skill)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 一键生成公司尽调报告——输入公司名或股票代码，自动产出结构化尽调报告初稿，覆盖工商信息、财务数据、股权结构、舆情风险、行业对标、投资结论。
 
 ## 适用人群
